@@ -1,1 +1,89 @@
 
+Of course! ❤️ Tap the Copy icon in the top-right corner of this code block to copy all the website code.
+
+```html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KATSEYE BLACKPINK Key System</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;min-height:100vh;
+background:radial-gradient(circle at top,#351018,#090909 65%);
+color:white;font-family:Arial,sans-serif;
+display:flex;align-items:center;justify-content:center;
+padding:20px
+}
+.card{
+width:100%;max-width:420px;
+background:#151115;border:1px solid #642331;
+border-radius:20px;padding:30px;
+box-shadow:0 0 35px #d0003830;
+text-align:center
+}
+h1{font-size:27px}
+h1 span{color:#ff365d}
+p{color:#aaa;font-size:14px}
+.tag{color:#ff526e;font-size:11px;letter-spacing:3px}
+button{
+width:100%;padding:15px;margin-top:14px;
+border:0;border-radius:10px;
+background:#d71943;color:white;
+font-weight:bold;font-size:15px;cursor:pointer
+}
+select{
+width:100%;padding:13px;margin-top:15px;
+background:#242027;color:white;
+border:1px solid #51303a;border-radius:9px
+}
+#result{
+display:none;margin-top:20px;padding:15px;
+background:#25171d;border-radius:10px;
+overflow-wrap:anywhere;color:#ff7891
+}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="tag">✦ OFFICIAL KEY SYSTEM ✦</div>
+<h1>KATSEYE <span>×</span> BLACKPINK</h1>
+<p>Generate your access key below.</p>
+<select id="duration">
+<option value="12">12 Hour Key</option>
+<option value="24">24 Hour Key</option>
+</select>
+<button onclick="generate()">GENERATE KEY</button>
+<div id="result">
+<b id="key"></b>
+<button onclick="copyKey()">COPY KEY</button>
+<p id="expiry"></p>
+</div>
+</div>
+<script>
+function generate(){
+const chars="ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789";
+let code="";
+for(let i=0;i<4;i++)
+code+=chars[Math.floor(Math.random()*chars.length)];
+const hours=Number(document.getElementById("duration").value);
+document.getElementById("key").textContent=
+"KATSEYE-BLACKPINK-"+code;
+document.getElementById("expiry").textContent=
+"Expires in "+hours+" hours (demo only)";
+document.getElementById("result").style.display="block";
+}
+function copyKey(){
+navigator.clipboard.writeText(
+document.getElementById("key").textContent
+).then(()=>alert("Key copied!"));
+}
+</script>
+</body>
+</html>
+```
+
+Then tap Commit changes! ❤️
